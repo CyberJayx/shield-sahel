@@ -1,5 +1,6 @@
 # 🛡️ Shield — Know what you're signing
 
+
 **Pre-signing transaction safety checker for Stellar (and, next, Celo agents and Solana).**
 
 Most wallet drains aren't hacks — they're signatures. A "payment" that secretly adds an
@@ -167,3 +168,4 @@ Current testnet deployer: `0xE24ce72c42c31434b84a6948eab4b10c709B46A7` (unfunded
 ## License
 
 MIT — see [`LICENSE`](./LICENSE). Built by **Sahel Finance**.
+**Live demo:** https://shield-sahel.vercel.app — by Cyberjay / Sahel Finance
