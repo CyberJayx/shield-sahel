@@ -1,0 +1,37 @@
+{
+  "name": "shield",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Shield — Know what you're signing. Pre-signing transaction safety checker for Stellar (and beyond).",
+  "author": "Sahel Finance",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "proof:testnet": "node scripts/testnet-proof.mjs",
+    "contracts:compile": "node contracts/scripts/compile.mjs",
+    "contracts:deploy:celo-sepolia": "node contracts/scripts/deploy-celo-sepolia.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "viem": "^2.58.14"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "solc": "^0.8.28",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

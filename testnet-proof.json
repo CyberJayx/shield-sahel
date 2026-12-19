@@ -1,0 +1,9 @@
+{
+  "network": "stellar-testnet",
+  "account": "GCFWQGGEI5WHP6QTCIN3UWY5KJOPRA5B2NVFPAXAE7R74IROO544VIX7",
+  "txHash": "85837d6c8d432028acfdc603c038be38e79a44bd86b5a7aa4bb39d1fde9fa274",
+  "explorer": "https://stellar.expert/explorer/testnet/tx/85837d6c8d432028acfdc603c038be38e79a44bd86b5a7aa4bb39d1fde9fa274",
+  "horizon": "https://horizon-testnet.stellar.org/transactions/85837d6c8d432028acfdc603c038be38e79a44bd86b5a7aa4bb39d1fde9fa274",
+  "submittedAt": "2026-12-19T05:15:55.138Z",
+  "note": "Harmless manageData('shield-proof') + 1 XLM self-payment on testnet. Secret key is gitignored and never published."
+}
