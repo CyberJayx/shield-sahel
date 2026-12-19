@@ -1,0 +1,24 @@
+name: Extract source
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract Shield source package
+        run: |
+          mkdir -p /tmp/extract
+          unzip -o web3-shield-source.zip -d /tmp/extract
+          unzip -l web3-shield-source.zip
+          shopt -s dotglob nullglob
+          entries=(/tmp/extract/*)
+          if [ ${#entries[@]} -eq 1 ] && [ -d "${entries[0]}" ]; then cp -a "${entries[0]}/." .; else cp -a /tmp/extract/. .; fi
+          rm -f web3-shield-source.zip .github/workflows/extract-source.yml
+          git config user.name "Cyberjay"
+          git config user.email "CyberJayx@users.noreply.github.com"
+          git add -A
+          git commit -m "Extract Shield full source (Cyberjay / Sahel Finance)"
+          git push
