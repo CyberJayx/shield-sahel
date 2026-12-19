@@ -58,14 +58,14 @@ Demo XDRs are real, parseable Stellar envelopes built locally from throwaway key
 
 ## Screenshots
 
-<!-- Capture these three before submitting; the UI is designed around them. -->
-1. **Hero / checker** — "Know what you're signing" headline, paste box with auto-detect hint,
-   demo-case grid below. *Alt: Shield home page with paste box for address, XDR, or domain.*
-2. **Critical report** — the wallet-drainer demo: red 100/100 gauge, "STOP" verdict,
-   plain-English operation list with the signer-add line highlighted, reason cards
-   (BUNDLED operation, new signer, master weight 0, claim lure). *Alt: Shield flags a drainer transaction as critical risk.*
-3. **Low-risk report** — the ordinary-payment demo: green gauge, clean explainer,
-   "no danger patterns" reasoning. *Alt: Shield clears an ordinary 25 XLM payment as low risk.*
+![Hero](docs/screenshots/hero.jpg)
+![Critical report](docs/screenshots/critical-report.jpg)
+ 
+![Low-risk report](docs/screenshots/low-risk-report.jpg)
+ 
+ 
+ 
+ 
 
 ## Run it
 
